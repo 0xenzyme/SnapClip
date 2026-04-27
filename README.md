@@ -1,5 +1,7 @@
 # social-clipper
 
+[中文文档](README.zh.md)
+
 Browser userscripts for clipping social posts into reusable writing/research material.
 
 ## X Social Clipper
