@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         X Social Clipper
-// @namespace    https://github.com/Cognitic-Labs/content-production-kit
+// @namespace    https://github.com/0xenzyme/SnapClip
 // @version      0.1.0
 // @description  Collect visible X/Twitter posts, expanded long posts, and thread pages into Markdown/JSON for content clipping.
 // @match        https://x.com/*
