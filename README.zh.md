@@ -18,7 +18,7 @@
 ### 使用方法
 
 1. 安装 Tampermonkey。
-2. 将 `tools/x-social-clipper.user.js` 添加为用户脚本。
+2. 打开 Tampermonkey 管理面板 → 点击 **新建脚本** → 粘贴 `tools/x-social-clipper.user.js` 的内容 → 保存。
 3. 打开 `x.com` 或 `twitter.com`。
 4. 滚动页面，直到所需帖子/线程可见。
 5. 点击 **Expand** 展开可见的长帖子文本。

@@ -20,7 +20,7 @@ Tampermonkey script for X/Twitter pages. It collects posts that are visible in t
 ### Usage
 
 1. Install Tampermonkey.
-2. Add `tools/x-social-clipper.user.js` as a userscript.
+2. Open the Tampermonkey dashboard → click **Create a new script** → paste the contents of `tools/x-social-clipper.user.js` → save.
 3. Open `x.com` or `twitter.com`.
 4. Scroll until the posts/thread you need are visible.
 5. Click **Expand** to open visible long-post text when possible.
